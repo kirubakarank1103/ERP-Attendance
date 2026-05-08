@@ -1,0 +1,12 @@
+{
+  "name": "attendance-system",
+  "version": "1.0.0",
+  "description": "MERN Stack Attendance Management System",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "start-backend": "cd backend && npm run dev",
+    "start-frontend": "cd frontend && npm start"
+  },
+  "keywords": ["mern", "attendance", "school", "erp"],
+  "license": "MIT"
+}
